@@ -1,0 +1,366 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+background-color: #FFFFFF;
+font-family: "Roboto", sans-serif;
+margin: 0; 
+
+}
+
+
+/* коофіцієнт line-height - 3,75 */
+
+.web-text {
+    color: #2196F3;
+}
+
+
+header {
+    display: flex;
+    padding: 40px 0px 0px 0px;
+    align-items: center;
+    margin-right: 215px;
+    margin-left: 215px;
+    cursor: pointer;
+  
+}
+
+
+
+
+.header-list1 {
+font-family: "Raleway", sans-serif;
+font-size: 26px;
+font-weight: bold;
+color: #212121;
+margin-right: 93px;
+}
+
+.header-list2 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #212121;
+    margin-right: 51px;
+    position: relative;
+}
+
+
+.header-list2::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    background-color: #2196F3;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.6s;
+}
+
+.header-list2:hover::after {
+    transform: scaleX(1);
+}
+
+
+
+
+.header-list3::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    background-color: #2196F3;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.6s;
+}
+
+.header-list3:hover::after {
+    transform: scaleX(1);
+}
+
+.header-list4::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    background-color: #2196F3;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.6s;
+}
+
+.header-list4:hover::after {
+    transform: scaleX(1);
+}
+
+.header-list5::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    background-color: #2196F3;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.6s;
+}
+
+.header-list5:hover::after {
+    transform: scaleX(1);
+}
+
+
+.header-list6::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    background-color: #2196F3;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.6s;
+}
+
+.header-list6:hover::after {
+    transform: scaleX(1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.header-list3 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #212121;
+    margin-right: 51px;
+       position: relative;
+}
+
+.header-list4 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #212121;
+    margin-right: 200px;
+       position: relative;
+}
+
+.header-list5 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #212121;
+    margin-right: 51px;
+       position: relative;
+}
+
+.header-list6 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #757575;
+       position: relative;
+}
+
+
+.header-list2:hover {
+color: #2196F3;
+}
+
+.header-list3:hover {
+ color: #2196F3;
+}
+
+.header-list4:hover {
+ color: #2196F3;
+}
+
+.header-list5:hover {
+   color: #2196F3;
+}
+
+.header-list6:hover {
+ color: #2196F3;
+}
+
+
+
+
+
+.title-block {
+    display: flex;
+    background-color: #2F303A;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    padding-top: 150px;
+    padding-bottom: 200px;
+}
+
+.title-block-heading {
+    font-size: 44px;
+    line-height: 60px;
+    color: white;
+    font-weight: 700; 
+    width: 700px;
+    text-align: center;
+}
+
+.title-block-button {
+    display: flex;
+    margin-left: 250px;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    background-color: #2196F3;
+    border: none;
+    border-radius: 10px;
+    padding: 22px 32px 21px 32px;
+    cursor: pointer;
+}
+
+
+.inform-block {
+    display: flex;
+    margin-right: 215px;
+    margin-left: 215px;
+    gap: 30px;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.inform-block-smallblock-heading {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.inform-block-smallblock-text {
+    font-size: 14px;
+    font-weight: 400;
+    color: #757575;
+}
+
+
+
+.desription-block {
+    margin-right: 215px;
+    margin-left: 215px;
+}
+
+.desription-block-heading {
+    display: flex;
+    font-size: 36px;
+    font-weight: 700;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.desription-block-img {
+    width: 370px;
+    height: 294px;
+}
+
+.description-block-images {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+
+
+
+
+.team-block {
+    background-color: #F5F4FA;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 150px;
+}
+
+.team-block-heading {
+    display: flex;
+    font-size: 36px;
+    font-weight: 700;
+    justify-content: center;
+    padding-top: 50px;    
+    width: 1500px;
+}
+
+.team-block-smallblock-img {
+    width: 270px;
+    height: 260px;
+}
+
+.team-block-heading-name {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.team-block-smallblock-work {
+    font-size: 16px;
+    font-weight: 400;
+    color: #757575;
+
+}
+
+.team-block-smallblock {
+    text-align: center;
+    background-color: #fff;
+    border-radius: 0 0 10px 10px;
+}
+
+
+footer {
+    background-color: #2F303A;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 215px;
+}
+
+.footer-list1 {
+    font-family: "Raleway", sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: white;
+}
+
+.footer-list2 {
+    font-size: 14px;
+    font-weight: 300;
+    color: white;
+    letter-spacing: 3%;
+}
+
+.footer-list3 {
+    font-size: 14px;
+    font-weight: 300;
+    color: white;
+    letter-spacing: 3%;
+    opacity: 60%;
+}
+
+.footer-list4 {
+    font-size: 14px;
+    font-weight: 300;
+    color: white;
+    letter-spacing: 3%;
+    opacity: 60%;
+}
